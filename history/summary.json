@@ -4,20 +4,20 @@
     "url": "https://www.jhsnet.net/",
     "icon": "https://icons.duckduckgo.com/ip3/www.jhsnet.net.ico",
     "slug": "jhsnet-net",
-    "status": "up",
+    "status": "down",
     "uptime": "99.31%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "97.63%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "97.65%",
     "time": 999,
     "timeDay": 567,
-    "timeWeek": 1115,
+    "timeWeek": 1111,
     "timeMonth": 912,
     "timeYear": 1001,
     "dailyMinutesDown": {
-      "2026-08-01": 69,
       "2026-08-02": 192,
+      "2026-08-01": 1,
       "2026-08-03": 269,
       "2026-08-05": 197,
       "2026-08-06": 128,
@@ -71,7 +71,8 @@
       "2026-10-19": 49,
       "2026-10-31": 227,
       "2026-11-01": 350,
-      "2026-11-21": 70
+      "2026-11-21": 70,
+      "2026-12-18": 5
     }
   },
   {
@@ -79,19 +80,18 @@
     "url": "https://www.jhsnet.net/english.html",
     "icon": "https://icons.duckduckgo.com/ip3/www.jhsnet.net.ico",
     "slug": "jhsnet-net-english",
-    "status": "up",
-    "uptime": "99.30%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.31%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.85%",
-    "uptimeYear": "97.62%",
+    "uptimeYear": "97.63%",
     "time": 541,
     "timeDay": 597,
-    "timeWeek": 704,
+    "timeWeek": 701,
     "timeMonth": 704,
     "timeYear": 643,
     "dailyMinutesDown": {
-      "2026-07-26": 56,
       "2026-07-27": 59,
       "2026-07-28": 194,
       "2026-07-29": 149,
@@ -150,7 +150,8 @@
       "2026-10-19": 44,
       "2026-10-31": 222,
       "2026-11-01": 345,
-      "2026-11-21": 65
+      "2026-11-21": 65,
+      "2026-12-18": 0
     }
   },
   {
@@ -166,7 +167,7 @@
     "uptimeYear": "100.00%",
     "time": 675,
     "timeDay": 470,
-    "timeWeek": 628,
+    "timeWeek": 619,
     "timeMonth": 629,
     "timeYear": 669,
     "dailyMinutesDown": {}

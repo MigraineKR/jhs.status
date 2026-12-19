@@ -4,16 +4,16 @@
     "url": "https://www.jhsnet.net/",
     "icon": "https://icons.duckduckgo.com/ip3/www.jhsnet.net.ico",
     "slug": "jhsnet-net",
-    "status": "down",
-    "uptime": "99.31%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.83%",
-    "uptimeYear": "97.65%",
+    "status": "up",
+    "uptime": "99.30%",
+    "uptimeDay": "79.03%",
+    "uptimeWeek": "97.00%",
+    "uptimeMonth": "99.15%",
+    "uptimeYear": "97.59%",
     "time": 999,
-    "timeDay": 567,
-    "timeWeek": 1111,
-    "timeMonth": 912,
+    "timeDay": 579,
+    "timeWeek": 1046,
+    "timeMonth": 902,
     "timeYear": 1001,
     "dailyMinutesDown": {
       "2026-08-02": 192,
@@ -72,7 +72,8 @@
       "2026-10-31": 227,
       "2026-11-01": 350,
       "2026-11-21": 70,
-      "2026-12-18": 5
+      "2026-12-19": 112,
+      "2026-12-18": 190
     }
   },
   {
@@ -80,17 +81,17 @@
     "url": "https://www.jhsnet.net/english.html",
     "icon": "https://icons.duckduckgo.com/ip3/www.jhsnet.net.ico",
     "slug": "jhsnet-net-english",
-    "status": "down",
-    "uptime": "99.31%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.85%",
-    "uptimeYear": "97.63%",
-    "time": 541,
-    "timeDay": 597,
-    "timeWeek": 701,
-    "timeMonth": 704,
-    "timeYear": 643,
+    "status": "up",
+    "uptime": "99.29%",
+    "uptimeDay": "79.37%",
+    "uptimeWeek": "97.05%",
+    "uptimeMonth": "99.17%",
+    "uptimeYear": "97.58%",
+    "time": 542,
+    "timeDay": 598,
+    "timeWeek": 688,
+    "timeMonth": 701,
+    "timeYear": 644,
     "dailyMinutesDown": {
       "2026-07-27": 59,
       "2026-07-28": 194,
@@ -151,7 +152,8 @@
       "2026-10-31": 222,
       "2026-11-01": 345,
       "2026-11-21": 65,
-      "2026-12-18": 0
+      "2026-12-19": 112,
+      "2026-12-18": 185
     }
   },
   {
@@ -166,9 +168,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 675,
-    "timeDay": 470,
-    "timeWeek": 619,
-    "timeMonth": 629,
+    "timeDay": 510,
+    "timeWeek": 610,
+    "timeMonth": 626,
     "timeYear": 669,
     "dailyMinutesDown": {}
   }
